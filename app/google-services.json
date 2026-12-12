@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864541324789",
+    "project_id": "torati-bdac4",
+    "storage_bucket": "torati-bdac4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864541324789:android:c96a60a9ba63919f345cbc",
+        "android_client_info": {
+          "package_name": "com.example.torati"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkSJX45HIbglOUFqx9Snea2EzwAlFmHB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
